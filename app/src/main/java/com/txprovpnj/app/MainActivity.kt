@@ -22,7 +22,7 @@ class MainActivity : Activity() {
             orientation = LinearLayout.VERTICAL
             gravity = Gravity.CENTER
             setPadding(28, 35, 28, 35)
-            setBackgroundColor(background)
+            setBackground(background)
         }
 
         val logo = TextView(this).apply {
