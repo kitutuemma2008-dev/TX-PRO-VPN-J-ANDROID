@@ -5,3 +5,8 @@ local.properties
 *.iml
 .idea/
 .DS_Store
+
+# Local build files
+TX-PRO-VPN-J-APK.zip
+extracted_apk/
+app/src/main/java/com/txprovpnj/app/MainActivity.kt.backup
